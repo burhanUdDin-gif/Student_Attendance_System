@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendence System</title>
+    <link rel="stylesheet" href="Attendence_System.css">
+</head>
+<body>
+    <div class="container">
+        <div class="js-header-detail">
+            <div class="js-application-name">
+                <h1>Student Attendance System</h1>
+            </div>
+            <div class="js-application-date">
+                <span>📆</span>
+                <span class="date"></span>
+                <span class="month-year"></span>
+                <span class="day-name"></span>
+            </div>
+        </div>
+        <div class="js-main-body-detail">
+            <div class="js-manage-students">
+                <h3>Manage Students</h3>
+                <p>Add New Student</p>
+                <input onkeydown="onClickProp(event)" type="text" class="js-input-student-name" placeholder="Enter Student name">
+                <button onclick="addStudentList()" class="js-add-input-button">Add Student</button>
+                <div class="js-Student-list">
+                    <p class="js-list">Student List</p>
+                    <div class="js-show-student"></div>
+                </div>
+            </div>
+            <div class="js-attendence-detail">
+                <div class="js-mark-attendence">
+                    <h3 class="js-h3-heading">Mark Attendance Today</h3>
+                    <div class="js-attendance-list"></div>
+                    <button onclick="saveAttendance()" class="js-save-attendance">Save Today Attendance</button>
+                </div>
+                <div class="js-attendence-summary">
+                    <h3>Attendance Summary</h3>
+                    <div class="js-all-attendance-summary"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="Attendence_System.js"></script>
+</body>
+</html>
